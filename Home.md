@@ -33,3 +33,8 @@ Generates SVs to even out scroll speed changes due to BPM changes.
 ### Sequencer:
 
 This program takes a sequence of user inputs and allows them to create a looping sequence of that particular SV pattern with a user-defined gap.
+
+## Resources
+
+- [manialib-wiki](https://github.com/Eve-ning/sv-tool/wiki/manialib-wiki)
+
