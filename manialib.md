@@ -1,6 +1,6 @@
 # manialib
-This is where all of the supporting functions go
-If you do use these files somewhere else give me a heads up here or on osu! Evening
+This is where all of the supporting functions go!  
+If you do use these files somewhere else give me a heads up here or on osu! Evening.
 
 ## Legends
 
