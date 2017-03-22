@@ -6,35 +6,29 @@ This is a _third_ re-code of my 0.02 release due to really bad formatting and I 
 I am still a beginner coder so there will definitely be better optimizations of my code
 
 ## Features
-### Stutter
-
+### [Stutter](https://github.com/Eve-ning/sv-tool/wiki/Stutter)
 Creates Timing Points that create a shaking effect.
 
-### Copies:
-
+### [Copies](https://github.com/Eve-ning/sv-tool/wiki/Copier)
 Copies SVs to notes specified.
 
-### Measure Lines:
-
+### [Measure Lines](https://github.com/Eve-ning/sv-tool/wiki/Measure-Lines)
 Generates Measure Lines.
 
-### False:
+### [False](https://github.com/Eve-ning/sv-tool/wiki/False)
+Generates Timing Points in such a way that it creates an illusion of constant snapping.
 
-Generates SVs in such a way that it creates an illusion of constant snapping.
-
-### Sine:
-
+### [Sine](https://github.com/Eve-ning/sv-tool/wiki/Sine)
 Generates [Sine](https://en.wikipedia.org/wiki/Sine_wave) Timing Points.
 
-### Normalizer:
-
+### [Normalizer](https://github.com/Eve-ning/sv-tool/wiki/Normalizer)
 Generates SVs to even out scroll speed changes due to BPM changes.
 
-### Sequencer:
-
+### Sequencer (WIP)
 This program takes a sequence of user inputs and allows them to create a looping sequence of that particular SV pattern with a user-defined gap.
 
-## Resources
+## Developer Resources
 
 - [manialib-wiki](https://github.com/Eve-ning/sv-tool/wiki/manialib-wiki)
+- [Calibration](https://github.com/Eve-ning/sv-tool/wiki/Calibration)
 
