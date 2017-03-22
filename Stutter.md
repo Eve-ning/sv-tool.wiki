@@ -1,4 +1,4 @@
-### Creates Timing Points that create a shaking effect.
+_Creates Timing Points that create a shaking effect._
   
 # Stutter (SV)
   
