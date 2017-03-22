@@ -5,7 +5,6 @@ You wouldn't really want to touch this unless you know what it does.
 It's mainly for me to check if a function got broken or something really quickly.
 
 ## Calibration Log (22/3/2017)
-
 	[CALIBRATION_0]
 	[CALIBRATION _CONVERTER.BPM_CtoV]
 	[60]
@@ -67,12 +66,49 @@ It's mainly for me to check if a function got broken or something really quickly
 	176435,-68.4848484848485,3,1,0,5,0,0
 	STOP
 
-	[CALIBRATION _FLOORING_CAL.Flooring_M]
+	[CALIBRATION _FLOORING_CAL.Flooring_S]
 	Preset:
-	1369,344.827586206897,4,3,0,55,1,0
+	1000,1000,4,1,0,10,1,0
 	STOP
 
+	[FUNCTION INITIALIZED REQUIRES FLOORING]
+	Input all BPM points below <ONLY BPM POINTS>:
+	Input Timing Point (*) <Type STOP to stop Input>:
+	1000,1000,4,1,0,10,1,0
+	STOP
+	[FLOORING] 1000.000 -> 1000.000
+	1000.000
 
+	[CALIBRATION _FLOORING_CAL.Flooring_M]
+	Preset:
+	1000,1000,4,1,0,10,1,0
+	STOP
+
+	[FUNCTION INITIALIZED REQUIRES FLOORING]
+	Input all BPM points below <ONLY BPM POINTS>:
+	Input Timing Point (*) <Type STOP to stop Input>:
+	1000,1000,4,1,0,10,1,0
+	STOP
+	[FLOORING] 1000.000 -> 1000.000
+	[FLOORING] 2000.000 -> 2000.000
+	[FLOORING] 3000.000 -> 3000.000
+	1000.000
+	2000.000
+	3000.000
+
+	[CALIBRATION _INPUT_VALIDATOR_CAL.Input_Value_I]
+	Preset:
+	10
+
+	[Integer] (5 ~ 15): 10
+	10
+	[CALIBRATION _INPUT_VALIDATOR_CAL.Input_Value_D]
+	Preset:
+	10.5
+
+	[Double] (5.000000 ~ 15.000000):
+	10.5
+	10.500
 	[CALIBRATIONF_I]
 	[CALIBRATION _Stutter_CAL.Stutter_SV]
 	Preset:
