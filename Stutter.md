@@ -21,12 +21,25 @@ For example, if your 2nd SV is right in the middle of 2 notes, the threshold her
 ## Input Initial SV
 The program will calculate the range that is allowed for you to generate SVs while maintaining all SVs to be **>0.1 and <10.0**
 
-## Sample Code
+## Sample Code (Input)
 
     Input Note (*): 00:01:000 (1000|3,1500|3,2000|3,2500|3,3000|3) -
     Input Average SV [Double] (0.100000 ~ 10.000000): 1
     Input Threshold [Double] (0.000000 ~ 100.000000): 50
     Input Initial SV [Double] [0.100000 ~ 1.900000]: 1.5
+
+## Sample Code (Output)
+
+    [Generating Code]
+    1000.000,-66.667,4,2,0,15,0,0
+    1250.000,-200.000,4,2,0,15,0,0
+    1500.000,-66.667,4,2,0,15,0,0
+    1750.000,-200.000,4,2,0,15,0,0
+    2000.000,-66.667,4,2,0,15,0,0
+    2250.000,-200.000,4,2,0,15,0,0
+    2500.000,-66.667,4,2,0,15,0,0
+    2750.000,-200.000,4,2,0,15,0,0
+    3000.000,-100.000,4,2,0,15,0,0
   
 # Stutter (BPM)
 
@@ -39,10 +52,22 @@ I'd assume if you're using this you know what you are doing.
 ## Input Initial BPM
 The program will calculate the range that is allowed for you to generate BPM Lines while maintaining all BPM Lines to be **>0.001 and <1000000.0**
   
-## Sample Code
+## Sample Code (Input)
   
     Input Note (*): 00:01:000 (1000|3,1500|3,2000|3,2500|3,3000|3) -
     Input Average BPM [Double] (0.000000 ~ *): 120
     Input Threshold [Double] (0.000000 ~ 100.000000): 50
     Input Initial BPM [Double] [0.001000 ~ 239.999000]: 180
 
+## Sample Code (Output)
+
+    [Generating Code]
+    1000.000,333.333,4,2,0,15,1,0
+    1250.000,1000.000,4,2,0,15,1,0
+    1500.000,333.333,4,2,0,15,1,0
+    1750.000,1000.000,4,2,0,15,1,0
+    2000.000,333.333,4,2,0,15,1,0
+    2250.000,1000.000,4,2,0,15,1,0
+    2500.000,333.333,4,2,0,15,1,0
+    2750.000,1000.000,4,2,0,15,1,0
+    3000.000,500.000,4,2,0,15,1,0
