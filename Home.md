@@ -12,7 +12,7 @@ Creates Timing Points that create a shaking effect.
 
 ### Copies:
 
-Copier copies SVs to notes specified.
+Copies SVs to notes specified.
 
 ### Measure Lines:
 
