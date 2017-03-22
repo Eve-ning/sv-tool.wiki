@@ -6,7 +6,7 @@ _Generates Sine Timing Points._
 The first note will mark the start of the Sine generation and the second will mark the end.  
 
 ## [FLOORING] Input all BPM points below <ONLY BPM POINTS>
-More Details: [Flooring](#).  
+More Details: [Flooring](https://github.com/Eve-ning/sv-tool/wiki/Flooring).  
 Your main job is to input all BPM lines that your map contains.  
 Flooring, to put it simply is to fix rounding errors osu! editor creates.  
 
