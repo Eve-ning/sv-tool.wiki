@@ -10,25 +10,25 @@ If you do use these files somewhere else give me a heads up here or on osu! Even
 - Eg. SV Code = -10; SV Value = 10
 - Eg. BPM Code = 600; BPM Value = 100
 
-**_Converter.BPM_CtoV:**  
+**_CONVERTER.BPM_CtoV:**  
 
 - Converts BPM Value to Code
 - Input (Double) Value
 - Return (Double) Code
 
-**_Converter.BPM_VtoC:** 
+**_CONVERTER.BPM_VtoC:** 
 
 - Converts BPM Code to Value
 - Input (Double) Code
 - Return (Double) Value
 	
-**_Converter.SV_CtoV:**
+**_CONVERTER.SV_CtoV:**
 
 - Converts SV Value to Code  
 - Input (Double) Value  
 - Return (Double) Code  
 
-**_Converter.SV_VtoC:**
+**_CONVERTER.SV_VtoC:**
 
 - Converts SV Code to Value  
 - Input (Double) Code  
