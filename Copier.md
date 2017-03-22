@@ -9,14 +9,14 @@ Do take note that _"overlapping"_ of Timing Points are possible, so you might wa
 ## Input Timing Point (*)
 These are the Timing Points to be copied over to the notes specified.  
   
-## Sample Code (Input) 
+### Sample Code (Input) 
     Input Note (*): 00:01:000 (1000|3,1500|3,2000|3,2500|3,3000|3) -
     Input Timing Point (*) <Type STOP to stop Input>:
     100,-50,4,2,0,15,0,0
     200,-100,4,2,0,15,1,0
     STOP
 
-## Sample Code (Output)
+### Sample Code (Output)
     [Generating Code]
     1000.000,-50.000,4,2,0,15,0,0
     1100.000,-100.000,4,2,0,15,1,0
