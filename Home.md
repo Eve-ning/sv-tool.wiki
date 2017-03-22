@@ -29,6 +29,7 @@ This program takes a sequence of user inputs and allows them to create a looping
 
 ## Developer Resources
 
-- [manialib-wiki](https://github.com/Eve-ning/sv-tool/wiki/manialib-wiki)
+- [function](https://github.com/Eve-ning/sv-tool/wiki/function)
+- [manialib](https://github.com/Eve-ning/sv-tool/wiki/manialib)
 - [Calibration](https://github.com/Eve-ning/sv-tool/wiki/Calibration)
 
