@@ -2,16 +2,7 @@
 This is where all of the supporting functions go
 If you do use these files somewhere else give me a heads up here or on osu! Evening
 
-## Functions
-
-- C: Code
-- V: Value
-- NN: Note (Short)
-- NL: Note (Long)
-- T: Timing Point
-- S: Singular
-- M: Mulitple
-- V: Vector
+## Legends
 
 - Code: The code you find in the .osu format
 - Value: The actual value for that parameter
