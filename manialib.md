@@ -2,7 +2,7 @@
 This is where all of the supporting functions go!  
 If you do use these files somewhere else give me a heads up here or on osu! Evening.
 
-## Legends
+## Notes
 
 - Code: The code you find in the .osu format
 - Value: The actual value for that parameter
