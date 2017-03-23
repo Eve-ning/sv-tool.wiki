@@ -7,5 +7,5 @@
 **[Sine](https://github.com/Eve-ning/sv-tool/wiki/Sine)**  
 **[(Developer) manialib](https://github.com/Eve-ning/sv-tool/wiki/manialib)**  
 **[(Developer) function](https://github.com/Eve-ning/sv-tool/wiki/function)**  
-**[(Developer) Calibrator](https://github.com/Eve-ning/sv-tool/wiki/Calibrator)**  
+**[(Developer) Calibration](https://github.com/Eve-ning/sv-tool/wiki/Calibration)**  
 **[osu! profile](https://osu.ppy.sh/u/2193881)**  
